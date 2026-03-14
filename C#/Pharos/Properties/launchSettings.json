@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Pharos": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
